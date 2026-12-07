@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ghrit-igl/aayu-mobile-ide"><img src="https://img.shields.io/badge/Platform-Mobile_Web_%26_Android-emerald?style=for-the-badge&logo=android" alt="Platform"/></a>
-  <a href="https://github.com/Ghrit-igl/aayu-mobile-ide"><img src="https://img.shields.io/badge/Stack-React_18_+_Vite_6-cyan?style=for-the-badge&logo=vite" alt="Stack"/></a>
-  <a href="https://github.com/Ghrit-igl/aayu-mobile-ide"><img src="https://img.shields.io/badge/Sync-Live_GitHub-blue?style=for-the-badge&logo=github" alt="GitHub Sync"/></a>
+  <a href="https://github.com/Minato95-ayu/aayu-mobile-ide"><img src="https://img.shields.io/badge/Platform-Mobile_Web_%26_Android-emerald?style=for-the-badge&logo=android" alt="Platform"/></a>
+  <a href="https://github.com/Minato95-ayu/aayu-mobile-ide"><img src="https://img.shields.io/badge/Stack-React_18_+_Vite_6-cyan?style=for-the-badge&logo=vite" alt="Stack"/></a>
+  <a href="https://github.com/Minato95-ayu/aayu-mobile-ide"><img src="https://img.shields.io/badge/Sync-Live_GitHub-blue?style=for-the-badge&logo=github" alt="GitHub Sync"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="License"/></a>
 </p>
 
@@ -68,4 +68,4 @@ npm run build
 ---
 
 ## 📄 License
-MIT License (c) 2026 Ayush Kaushik ([@Ghrit-igl](https://github.com/Ghrit-igl)).
+MIT License (c) 2026 Ayush Kaushik ([@Minato95-ayu](https://github.com/Minato95-ayu)).
